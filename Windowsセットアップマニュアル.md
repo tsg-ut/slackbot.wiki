@@ -26,6 +26,8 @@ Expand-Archive gtk.zip -DestinationPath "C:\GTK"
 Invoke-WebRequest "https://downloads.sourceforge.net/project/libjpeg-turbo/2.0.4/libjpeg-turbo-2.0.4-vc64.exe" -OutFile "libjpeg.exe" -UserAgent NativeHost
 .\libjpeg.exe /S
 
+# ここで再起動 (本当に必要? 要検証)
+
 # slackbotをクローンする
 git clone --recursive https://github.com/tsg-ut/slackbot.git
 cd slackbot
